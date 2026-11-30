@@ -31,7 +31,7 @@
         </div>
     @endif
 
-    <form action="{{ route('register.store') }}" method="POST">
+    <form action="{{ route('register.store') }}" method="POST" novalidate>
         @csrf
         <div class="form-group">
             <label>名前</label>
