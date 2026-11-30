@@ -12,6 +12,7 @@ LaravelのFormRequestを使用して、ユーザー登録フォームのバリ�
 - MySQL
 - FormRequest / バリデーションルール
 - Blade
+- ChatGPT（エラー発生時の補助）
 
 ## 学んだこと
 - FormRequestを使用してバリデーションの処理をコントローラーから分離し、入力チェックのルールを管理する方法
