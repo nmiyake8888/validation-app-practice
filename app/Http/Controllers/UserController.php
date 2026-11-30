@@ -2,14 +2,19 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Requests\StoreUserRequest;
-
-// ルーティング
-Route::get('/register', [UserController::class, 'create'])->name('register.create');
-Route::post('/register', [UserController::class, 'store'])->name('register.store');
+use App\Http\Requests\StoreUserRequest;
+use App\Models\User;
+use Illuminate\Support\Facades\Hash;
 
 class UserController extends Controller
 {
+    // 登録画面表示
+    public function create()
+    {
+        return view('register');
+    }
+
+    // ユーザー登録処理
     public function store(StoreUserRequest $request)
     {
         $validated = $request->validated();
@@ -20,9 +25,6 @@ class UserController extends Controller
             'password' => Hash::make($validated['password']),
         ]);
 
-        Auth::login($user);
-
-        return redirect('/register_success')
+        return redirect()->route('register.success');
     }
-
 }

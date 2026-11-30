@@ -21,13 +21,13 @@ class StoreUserRequest extends FormRequest
     {
         return [
             'name.required' => '名前は必須です',
-            'namae.max' => '名前は50文字以内で入力してください'
-            'email.required' => 'メールアドレスは必須です'
-            'email.email' => 'メールアドレスの形式が正しくありません'
-            'email.unique' => 'このメールアドレスは既に使用されています'
-            'password.required' => 'パスワードは必須です'
-            'password.min' => 'パスワードは8文字以上で入力してください'
-            'password.confirmed' => 'パスワードが一致しません'
+            'name.max' => '名前は50文字以内で入力してください',
+            'email.required' => 'メールアドレスは必須です',
+            'email.email' => 'メールアドレスの形式が正しくありません',
+            'email.unique' => 'このメールアドレスは既に使用されています',
+            'password.required' => 'パスワードは必須です',
+            'password.min' => 'パスワードは8文字以上で入力してください',
+            'password.confirmed' => 'パスワードが一致しません',
         ];
     }
 }
